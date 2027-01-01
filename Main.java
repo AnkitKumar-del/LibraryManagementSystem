@@ -83,7 +83,7 @@ public class Main {
                     displayService.displayIssuedBooks(library);
                     break;
                 case 0:
-                    System.out.println("Thank you!");
+                    System.out.println("Thank you for visiting our library!");
                     break;
                 default:
                     System.out.println("Invalid choice!");
