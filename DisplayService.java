@@ -18,7 +18,7 @@ public class DisplayService {
 
         for (Book book : library.getBooks()) {
 
-            if (!book.isAvailable()) {
+            if (book.isAvailable()) {
                 book.display();
                 found = true;
             }
