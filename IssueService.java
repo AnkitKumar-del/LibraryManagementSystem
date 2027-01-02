@@ -1,8 +1,5 @@
 public class IssueService {
-
-    public void issueBook(Library library, int id,
-                          String studentName) {
-
+    public void issueBook(Library library, int id,String studentName) {
         Book book = library.findBook(id);
 
         if (book == null) {
@@ -21,8 +18,6 @@ public class IssueService {
         }
 
         book.setIssuedTo(studentName);
-
-        System.out.println("Book issued successfully to "
-                           + studentName);
+        System.out.println("Book issued successfully to "+ studentName);
     }
 }

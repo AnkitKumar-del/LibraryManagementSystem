@@ -1,4 +1,3 @@
-
 public class Book {
 
     private int id;
@@ -46,12 +45,6 @@ public class Book {
     }
 
     public void display() {
-        System.out.println(
-            "ID: " + id +
-            " | Title: " + title +
-            " | Author: " + author +
-            " | Status: " +
-            (isAvailable() ? "Available" : "Issued to " + issuedTo)
-        );
+        System.out.println("ID: " + id +" | Title: " + title +" | Author: " + author +" | Status: " +(isAvailable() ? "Available" : "Issued to " + issuedTo));
     }
 }

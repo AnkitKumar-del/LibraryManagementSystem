@@ -1,10 +1,6 @@
-
 import java.util.ArrayList;
-
 public class Library {
-
     private ArrayList<Book> books = new ArrayList<>();
-
     public ArrayList<Book> getBooks() {
         return books;
     }
@@ -15,7 +11,6 @@ public class Library {
                 return book;
             }
         }
-
         return null;
     }
 }

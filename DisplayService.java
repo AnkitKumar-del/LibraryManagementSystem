@@ -1,7 +1,5 @@
 public class DisplayService {
-
     public void displayAllBooks(Library library) {
-
         if (library.getBooks().isEmpty()) {
             System.out.println("No books in library!");
             return;
@@ -13,9 +11,7 @@ public class DisplayService {
     }
 
     public void displayAvailableBooks(Library library) {
-
         boolean found = false;
-
         for (Book book : library.getBooks()) {
 
             if (book.isAvailable()) {
@@ -30,9 +26,7 @@ public class DisplayService {
     }
 
     public void displayIssuedBooks(Library library) {
-
         boolean found = false;
-
         for (Book book : library.getBooks()) {
 
             if (!book.isAvailable()) {

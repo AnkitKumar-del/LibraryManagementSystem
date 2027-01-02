@@ -2,9 +2,7 @@ import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
 
 public class LibraryTest {
-
     public static void main(String[] args) {
-
         Library library = new Library();
         BookManagementService bookService = new BookManagementService();
         IssueService issueService = new IssueService();
@@ -29,8 +27,7 @@ public class LibraryTest {
 
         // Test 5: Update book
         bookService.updateBook(library, 101, "Advanced Java", "James Gosling");
-        assert library.findBook(101).getTitle().equals("Advanced Java")
-                : "Update book test failed";
+        assert library.findBook(101).getTitle().equals("Advanced Java"): "Update book test failed";
 
         // Test 6: Available list shows only books that are not issued
         bookService.addBook(library, 102, "Python", "Guido");
@@ -43,8 +40,7 @@ public class LibraryTest {
         System.setOut(console);
 
         String available = output.toString();
-        assert available.contains("ID: 102") && !available.contains("ID: 101")
-                : "Available books display test failed";
+        assert available.contains("ID: 102") && !available.contains("ID: 101"): "Available books display test failed";
 
         System.out.println("All tests passed!");
     }
